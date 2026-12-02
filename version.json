@@ -1,18 +1,21 @@
 {
     "produto":  "ifEsocial",
-    "versao":  "1.8.18.0",
-    "data":  "2026-11-13",
-    "titulo":  "ifEsocial 1.8.18.0",
-    "download":  "https://github.com/ifsales/IfEsocial/releases/download/v1.8.18.0/ifEsocial_Setup_1.8.18.0.exe",
-    "arquivo":  "ifEsocial_Setup_1.8.18.0.exe",
-    "sha256":  "5c6897a62909cd2eb9ac8380b991dbeac4aa2d27a8a7db346c279d1580d115f5",
+    "versao":  "1.8.19.0",
+    "data":  "2026-12-02",
+    "titulo":  "ifEsocial 1.8.19.0",
+    "download":  "https://github.com/ifsales/IfEsocial/releases/download/v1.8.19.0/ifEsocial_Setup_1.8.19.0.exe",
+    "arquivo":  "ifEsocial_Setup_1.8.19.0.exe",
+    "sha256":  "495268d28d8ebbba633af231c1a7b5ab650562094da56ef96098048d34fe31b4",
     "portable":  {
-                     "arquivo":  "ifEsocial_Portable_1.8.18.0.zip",
-                     "download":  "https://github.com/ifsales/IfEsocial/releases/download/v1.8.18.0/ifEsocial_Portable_1.8.18.0.zip",
-                     "sha256":  "a515e625c6ce62bf9183718484678bf82ae9db7030d0ae6da940196b7cf0efe3"
+                     "arquivo":  "ifEsocial_Portable_1.8.19.0.zip",
+                     "download":  "https://github.com/ifsales/IfEsocial/releases/download/v1.8.19.0/ifEsocial_Portable_1.8.19.0.zip",
+                     "sha256":  "c7e823bdeb0d619e17d846a268828ad7f161536193abbf34c9560386b5868d02"
                  },
     "obrigatoria":  false,
     "descricao":  [
-                      "S-1210: dados do dependente no próprio evento (erro 1861)"
+                      "Menu lateral",
+                      "Rubrica 917-15 (auxílio-doença sem patronal): análise do operador",
+                      "codRubr: incidência CP pela contribuição patronal do movimento (igual ao SIP)",
+                      "Isenção de 65 anos (9008/9009/9012/9013)"
                   ]
 }
