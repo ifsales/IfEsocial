@@ -1,20 +1,21 @@
 {
     "produto":  "ifEsocial",
-    "versao":  "1.8.23.0",
+    "versao":  "1.8.24.0",
     "data":  "2026-12-11",
-    "titulo":  "ifEsocial 1.8.23.0",
-    "download":  "https://github.com/ifsales/IfEsocial/releases/download/v1.8.23.0/ifEsocial_Setup_1.8.23.0.exe",
-    "arquivo":  "ifEsocial_Setup_1.8.23.0.exe",
-    "sha256":  "40e65d41f08d0ff2410a586af2c4fcfb12aea951e30ff908eac96e6b067d50da",
+    "titulo":  "ifEsocial 1.8.24.0",
+    "download":  "https://github.com/ifsales/IfEsocial/releases/download/v1.8.24.0/ifEsocial_Setup_1.8.24.0.exe",
+    "arquivo":  "ifEsocial_Setup_1.8.24.0.exe",
+    "sha256":  "bebcbf86340eb2bca1f409dc133daf3151f42991093b27dfddc2ee1621eb18f6",
     "portable":  {
-                     "arquivo":  "ifEsocial_Portable_1.8.23.0.zip",
-                     "download":  "https://github.com/ifsales/IfEsocial/releases/download/v1.8.23.0/ifEsocial_Portable_1.8.23.0.zip",
-                     "sha256":  "90c2d7d338613b19b6a1bf7e0a53e023cb5ad4ddb74c5e7a41e730e0243d078e"
+                     "arquivo":  "ifEsocial_Portable_1.8.24.0.zip",
+                     "download":  "https://github.com/ifsales/IfEsocial/releases/download/v1.8.24.0/ifEsocial_Portable_1.8.24.0.zip",
+                     "sha256":  "880b096909f9ced949f42be04827eaabca053b06f41083457cad9b79de6a28ad"
                  },
-    "obrigatoria":  true,
+    "obrigatoria":  false,
     "descricao":  [
-                      "Atualização obrigatória ao abrir o programa",
-                      "Tela de atualização redesenhada",
-                      "Botões do programa todo"
+                      "Envio automático: reenvio do erro 401/106 com o recibo do ConferIR",
+                      "Arquivo do ConferIR com recibos",
+                      "Remuneração em outra entidade: tpInsc com o texto \"CNPJ\" (402/17)",
+                      "Tela do envio automático: reenviar as falhas e ler o erro completo"
                   ]
 }
