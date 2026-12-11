@@ -1,18 +1,18 @@
 {
     "produto":  "ifEsocial",
-    "versao":  "1.8.20.0",
-    "data":  "2026-12-02",
-    "titulo":  "ifEsocial 1.8.20.0",
-    "download":  "https://github.com/ifsales/IfEsocial/releases/download/v1.8.20.0/ifEsocial_Setup_1.8.20.0.exe",
-    "arquivo":  "ifEsocial_Setup_1.8.20.0.exe",
-    "sha256":  "ff78c3f85cae12bbbc7491a22dd44f46e4a130863e22c4517245cc82156a1d3b",
+    "versao":  "1.8.22.0",
+    "data":  "2026-12-11",
+    "titulo":  "ifEsocial 1.8.22.0",
+    "download":  "https://github.com/ifsales/IfEsocial/releases/download/v1.8.22.0/ifEsocial_Setup_1.8.22.0.exe",
+    "arquivo":  "ifEsocial_Setup_1.8.22.0.exe",
+    "sha256":  "447d91a188d1182d5cf4f0b45f725a4a3c0f2b319fa23d22639e20716f6a7854",
     "portable":  {
-                     "arquivo":  "ifEsocial_Portable_1.8.20.0.zip",
-                     "download":  "https://github.com/ifsales/IfEsocial/releases/download/v1.8.20.0/ifEsocial_Portable_1.8.20.0.zip",
-                     "sha256":  "15f637c1f8ee296a34df84d93470aff55ecfccba249125f0a8bb2a51fd700a7d"
+                     "arquivo":  "ifEsocial_Portable_1.8.22.0.zip",
+                     "download":  "https://github.com/ifsales/IfEsocial/releases/download/v1.8.22.0/ifEsocial_Portable_1.8.22.0.zip",
+                     "sha256":  "a8d484bcd2f4859119e5e1b526577002b4da8372784a62111e9c37984bdbb7df"
                  },
     "obrigatoria":  false,
     "descricao":  [
-                      "13º salário: previdência de outra entidade (infoMV) no S-1200"
+                      "S-2299 (desligamento) com aviso prévio indenizado"
                   ]
 }
