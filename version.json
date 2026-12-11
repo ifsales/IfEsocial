@@ -1,18 +1,20 @@
 {
     "produto":  "ifEsocial",
-    "versao":  "1.8.22.0",
+    "versao":  "1.8.23.0",
     "data":  "2026-12-11",
-    "titulo":  "ifEsocial 1.8.22.0",
-    "download":  "https://github.com/ifsales/IfEsocial/releases/download/v1.8.22.0/ifEsocial_Setup_1.8.22.0.exe",
-    "arquivo":  "ifEsocial_Setup_1.8.22.0.exe",
-    "sha256":  "447d91a188d1182d5cf4f0b45f725a4a3c0f2b319fa23d22639e20716f6a7854",
+    "titulo":  "ifEsocial 1.8.23.0",
+    "download":  "https://github.com/ifsales/IfEsocial/releases/download/v1.8.23.0/ifEsocial_Setup_1.8.23.0.exe",
+    "arquivo":  "ifEsocial_Setup_1.8.23.0.exe",
+    "sha256":  "40e65d41f08d0ff2410a586af2c4fcfb12aea951e30ff908eac96e6b067d50da",
     "portable":  {
-                     "arquivo":  "ifEsocial_Portable_1.8.22.0.zip",
-                     "download":  "https://github.com/ifsales/IfEsocial/releases/download/v1.8.22.0/ifEsocial_Portable_1.8.22.0.zip",
-                     "sha256":  "a8d484bcd2f4859119e5e1b526577002b4da8372784a62111e9c37984bdbb7df"
+                     "arquivo":  "ifEsocial_Portable_1.8.23.0.zip",
+                     "download":  "https://github.com/ifsales/IfEsocial/releases/download/v1.8.23.0/ifEsocial_Portable_1.8.23.0.zip",
+                     "sha256":  "90c2d7d338613b19b6a1bf7e0a53e023cb5ad4ddb74c5e7a41e730e0243d078e"
                  },
-    "obrigatoria":  false,
+    "obrigatoria":  true,
     "descricao":  [
-                      "S-2299 (desligamento) com aviso prévio indenizado"
+                      "Atualização obrigatória ao abrir o programa",
+                      "Tela de atualização redesenhada",
+                      "Botões do programa todo"
                   ]
 }
