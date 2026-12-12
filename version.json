@@ -1,18 +1,24 @@
 {
     "produto":  "ifEsocial",
-    "versao":  "1.8.25.0",
+    "versao":  "1.8.27.0",
     "data":  "2026-12-11",
-    "titulo":  "ifEsocial 1.8.25.0",
-    "download":  "https://github.com/ifsales/IfEsocial/releases/download/v1.8.25.0/ifEsocial_Setup_1.8.25.0.exe",
-    "arquivo":  "ifEsocial_Setup_1.8.25.0.exe",
-    "sha256":  "215ede8d964bf203fb45d91a381615a7186f9e5a3c611efc111a7a614aa3ad0d",
+    "titulo":  "ifEsocial 1.8.27.0",
+    "download":  "https://github.com/ifsales/IfEsocial/releases/download/v1.8.27.0/ifEsocial_Setup_1.8.27.0.exe",
+    "arquivo":  "ifEsocial_Setup_1.8.27.0.exe",
+    "sha256":  "2c49e844ea4daa693e86712a68c9e37fb6f29ed8f0d829ced16a51a32020e235",
     "portable":  {
-                     "arquivo":  "ifEsocial_Portable_1.8.25.0.zip",
-                     "download":  "https://github.com/ifsales/IfEsocial/releases/download/v1.8.25.0/ifEsocial_Portable_1.8.25.0.zip",
-                     "sha256":  "6540c34541a7a841dfe79386918f7dbf2ab0c49ddd84b35baae099392cddd8de"
+                     "arquivo":  "ifEsocial_Portable_1.8.27.0.zip",
+                     "download":  "https://github.com/ifsales/IfEsocial/releases/download/v1.8.27.0/ifEsocial_Portable_1.8.27.0.zip",
+                     "sha256":  "069f80bcd1b6edc71f25b2e04179afccc200eed8f6dd7baf38422745d6028650"
                  },
     "obrigatoria":  false,
     "descricao":  [
-                      "Relatórios do envio automático: detalhe da linha do CSV"
+                      "S-1210 da rescisão: tpPgto 2, ideDmDev empresa + registro (erro 724)",
+                      "Envio automático: recibo do S-1210 vindo do ConferIR",
+                      "Envio automático: \"recebe o retorno e resolve\"",
+                      "Caso de Tabatinga, 08/2026, CPF 09114418835 (989 + 106)",
+                      "Relatórios do envio automático: \"Copiar coluna\"",
+                      "Janelas fora da tela principal na barra de tarefas",
+                      "Como corrigir os CPFs de Tabatinga com a 1.8.27"
                   ]
 }
