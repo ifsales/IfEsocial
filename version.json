@@ -1,22 +1,20 @@
 {
     "produto":  "ifEsocial",
-    "versao":  "1.8.27.0",
-    "data":  "2026-12-11",
-    "titulo":  "ifEsocial 1.8.27.0",
-    "download":  "https://github.com/ifsales/IfEsocial/releases/download/v1.8.27.0/ifEsocial_Setup_1.8.27.0.exe",
-    "arquivo":  "ifEsocial_Setup_1.8.27.0.exe",
-    "sha256":  "32d07ce83524af49d81aa37f9f6cd3a2c76ca1fe09c17b89485403c2dfed1898",
+    "versao":  "1.8.30.0",
+    "data":  "2026-12-12",
+    "titulo":  "ifEsocial 1.8.30.0",
+    "download":  "https://github.com/ifsales/IfEsocial/releases/download/v1.8.30.0/ifEsocial_Setup_1.8.30.0.exe",
+    "arquivo":  "ifEsocial_Setup_1.8.30.0.exe",
+    "sha256":  "011ef877b1b3e34d398e1dd12698d6dffd2d6d3e7252b54445bcf5be60c9be06",
     "portable":  {
-                     "arquivo":  "ifEsocial_Portable_1.8.27.0.zip",
-                     "download":  "https://github.com/ifsales/IfEsocial/releases/download/v1.8.27.0/ifEsocial_Portable_1.8.27.0.zip",
-                     "sha256":  "b0ff047d1bb6c3cf34fd8716f51fecc7249ea36b42dc41c57678f5fa57bb4ecb"
+                     "arquivo":  "ifEsocial_Portable_1.8.30.0.zip",
+                     "download":  "https://github.com/ifsales/IfEsocial/releases/download/v1.8.30.0/ifEsocial_Portable_1.8.30.0.zip",
+                     "sha256":  "1c99c7bb43cffb6d400a781834a77af2650f16153927913ffb44e4d10fecdb3e"
                  },
     "obrigatoria":  false,
     "descricao":  [
-                      "S-1210 da rescisão: tpPgto 2, ideDmDev empresa + registro (erro 724)",
-                      "Envio automático: recibo do S-1210 vindo do ConferIR",
-                      "Envio automático: \"recebe o retorno e resolve\"",
-                      "Relatórios do envio automático: \"Copiar coluna\"",
-                      "Janelas fora da tela principal na barra de tarefas"
+                      "Atualizacao do ifEsocial - eventos periodicos do eSocial (S-1200, S-1202, S-1207, S-1210 e S-3000)",
+                      "Versao 1.8.30.0",
+                      "Instalador e portable sem banco local, sipcon.ini, certificado ou dados de cliente"
                   ]
 }
