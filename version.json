@@ -1,20 +1,20 @@
 {
     "produto":  "ifEsocial",
-    "versao":  "1.8.30.0",
-    "data":  "2026-12-12",
-    "titulo":  "ifEsocial 1.8.30.0",
-    "download":  "https://github.com/ifsales/IfEsocial/releases/download/v1.8.30.0/ifEsocial_Setup_1.8.30.0.exe",
-    "arquivo":  "ifEsocial_Setup_1.8.30.0.exe",
-    "sha256":  "011ef877b1b3e34d398e1dd12698d6dffd2d6d3e7252b54445bcf5be60c9be06",
+    "versao":  "1.8.31.0",
+    "data":  "2026-12-17",
+    "titulo":  "ifEsocial 1.8.31.0",
+    "download":  "https://github.com/ifsales/IfEsocial/releases/download/v1.8.31.0/ifEsocial_Setup_1.8.31.0.exe",
+    "arquivo":  "ifEsocial_Setup_1.8.31.0.exe",
+    "sha256":  "63c1b380ff0822672ebf0ec4c60f8f02e9bb9cec685e1e95d30ea87cefb00a8b",
     "portable":  {
-                     "arquivo":  "ifEsocial_Portable_1.8.30.0.zip",
-                     "download":  "https://github.com/ifsales/IfEsocial/releases/download/v1.8.30.0/ifEsocial_Portable_1.8.30.0.zip",
-                     "sha256":  "1c99c7bb43cffb6d400a781834a77af2650f16153927913ffb44e4d10fecdb3e"
+                     "arquivo":  "ifEsocial_Portable_1.8.31.0.zip",
+                     "download":  "https://github.com/ifsales/IfEsocial/releases/download/v1.8.31.0/ifEsocial_Portable_1.8.31.0.zip",
+                     "sha256":  "b654a996d9a35c418ed98cd4db8bb4888658118c3b05dbc892900c2934d90026"
                  },
     "obrigatoria":  false,
     "descricao":  [
-                      "Atualizacao do ifEsocial - eventos periodicos do eSocial (S-1200, S-1202, S-1207, S-1210 e S-3000)",
-                      "Versao 1.8.30.0",
-                      "Instalador e portable sem banco local, sipcon.ini, certificado ou dados de cliente"
+                      "S-1207: isenção na folha complementar com encargos",
+                      "S-1210: data do laudo da moléstia grave",
+                      "Certificado A3"
                   ]
 }
