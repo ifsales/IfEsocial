@@ -1,20 +1,22 @@
 {
     "produto":  "ifEsocial",
-    "versao":  "1.8.31.0",
-    "data":  "2026-12-17",
-    "titulo":  "ifEsocial 1.8.31.0",
-    "download":  "https://github.com/ifsales/IfEsocial/releases/download/v1.8.31.0/ifEsocial_Setup_1.8.31.0.exe",
-    "arquivo":  "ifEsocial_Setup_1.8.31.0.exe",
-    "sha256":  "63c1b380ff0822672ebf0ec4c60f8f02e9bb9cec685e1e95d30ea87cefb00a8b",
+    "versao":  "1.8.32.0",
+    "data":  "2026-12-19",
+    "titulo":  "ifEsocial 1.8.32.0",
+    "download":  "https://github.com/ifsales/IfEsocial/releases/download/v1.8.32.0/ifEsocial_Setup_1.8.32.0.exe",
+    "arquivo":  "ifEsocial_Setup_1.8.32.0.exe",
+    "sha256":  "f3f5752eeafd12a714f6e95a1a3e829f6330ba9a5d3d04e53c53c4d0dd247599",
     "portable":  {
-                     "arquivo":  "ifEsocial_Portable_1.8.31.0.zip",
-                     "download":  "https://github.com/ifsales/IfEsocial/releases/download/v1.8.31.0/ifEsocial_Portable_1.8.31.0.zip",
-                     "sha256":  "b654a996d9a35c418ed98cd4db8bb4888658118c3b05dbc892900c2934d90026"
+                     "arquivo":  "ifEsocial_Portable_1.8.32.0.zip",
+                     "download":  "https://github.com/ifsales/IfEsocial/releases/download/v1.8.32.0/ifEsocial_Portable_1.8.32.0.zip",
+                     "sha256":  "2a22ab63d4f4edaba123935896280e9edcd1ad7e277ca1cfea361c700b0f8cd1"
                  },
     "obrigatoria":  false,
     "descricao":  [
-                      "S-1207: isenção na folha complementar com encargos",
-                      "S-1210: data do laudo da moléstia grave",
-                      "Certificado A3"
+                      "Leiaute S-1.3 atualizado (NT 07/2026 e NT 08/2026, produção em 14/12/2026)",
+                      "Salário-paternidade",
+                      "S-1210: CPF de dependente inválido",
+                      "Fator da rubrica acima do limite",
+                      "Totais do fechamento (S-5011)"
                   ]
 }
