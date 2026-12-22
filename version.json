@@ -1,20 +1,22 @@
 {
     "produto":  "ifEsocial",
-    "versao":  "1.8.33.0",
+    "versao":  "1.8.34.0",
     "data":  "2026-12-22",
-    "titulo":  "ifEsocial 1.8.33.0",
-    "download":  "https://github.com/ifsales/IfEsocial/releases/download/v1.8.33.0/ifEsocial_Setup_1.8.33.0.exe",
-    "arquivo":  "ifEsocial_Setup_1.8.33.0.exe",
-    "sha256":  "01c37e4b8a2e22efc046f4db49fa5a4396c551c8dcd471f8eedee171d858bb1a",
+    "titulo":  "ifEsocial 1.8.34.0",
+    "download":  "https://github.com/ifsales/IfEsocial/releases/download/v1.8.34.0/ifEsocial_Setup_1.8.34.0.exe",
+    "arquivo":  "ifEsocial_Setup_1.8.34.0.exe",
+    "sha256":  "f500856872696cd349acaa62e9783d75aac13620bee556bc776a2aa4820646d0",
     "portable":  {
-                     "arquivo":  "ifEsocial_Portable_1.8.33.0.zip",
-                     "download":  "https://github.com/ifsales/IfEsocial/releases/download/v1.8.33.0/ifEsocial_Portable_1.8.33.0.zip",
-                     "sha256":  "403085886bab0cfa0eaadc42ece8b5b046ce45606485544b63c263e820a5d3d2"
+                     "arquivo":  "ifEsocial_Portable_1.8.34.0.zip",
+                     "download":  "https://github.com/ifsales/IfEsocial/releases/download/v1.8.34.0/ifEsocial_Portable_1.8.34.0.zip",
+                     "sha256":  "b3a403377afef6817bda525aee41742f970f813de9002419b3a5cf3199c06770"
                  },
     "obrigatoria":  false,
     "descricao":  [
-                      "Aposentado sem categoria no SIP",
-                      "Benefício não cadastrado: S-2400 e S-2410 automáticos",
-                      "Relatório \"Ajustes no SIP\""
+                      "Autônomo no S-1210 pela competência",
+                      "Dependentes direto no S-1210",
+                      "Valores retroativos no S-1200",
+                      "Aposentados e pensionistas",
+                      "S-1210 recusado por já existir (erro 106)"
                   ]
 }
