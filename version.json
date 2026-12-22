@@ -1,18 +1,20 @@
 {
     "produto":  "ifEsocial",
-    "versao":  "1.8.35.0",
+    "versao":  "1.8.36.0",
     "data":  "2026-12-22",
-    "titulo":  "ifEsocial 1.8.35.0",
-    "download":  "https://github.com/ifsales/IfEsocial/releases/download/v1.8.35.0/ifEsocial_Setup_1.8.35.0.exe",
-    "arquivo":  "ifEsocial_Setup_1.8.35.0.exe",
-    "sha256":  "b10cc1dd506c17f66dc3b7d0f53514ac761e57eee75dfcbe5bf5b17c30d25738",
+    "titulo":  "ifEsocial 1.8.36.0",
+    "download":  "https://github.com/ifsales/IfEsocial/releases/download/v1.8.36.0/ifEsocial_Setup_1.8.36.0.exe",
+    "arquivo":  "ifEsocial_Setup_1.8.36.0.exe",
+    "sha256":  "c15570bc0527a9b6b81baa58319031ab98cc79332502dade2d19e652b9b47b5f",
     "portable":  {
-                     "arquivo":  "ifEsocial_Portable_1.8.35.0.zip",
-                     "download":  "https://github.com/ifsales/IfEsocial/releases/download/v1.8.35.0/ifEsocial_Portable_1.8.35.0.zip",
-                     "sha256":  "9ef4595b76ce19f4c770c619cc2f882df821565cafbf1e4ffcc5c459a8253bcf"
+                     "arquivo":  "ifEsocial_Portable_1.8.36.0.zip",
+                     "download":  "https://github.com/ifsales/IfEsocial/releases/download/v1.8.36.0/ifEsocial_Portable_1.8.36.0.zip",
+                     "sha256":  "4d01bc5663ee368e36ddc3a0fecfd7db382bc18f123db01ed126323c0d6e8cb3"
                  },
     "obrigatoria":  false,
     "descricao":  [
-                      "Envio automático: cor em cada evento"
+                      "S-1210: pagamento da rescisão (erros 861 e 726)",
+                      "S-1210: folha paga no mês seguinte",
+                      "Envio automático: S-1210 já excluído"
                   ]
 }
