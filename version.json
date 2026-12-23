@@ -1,20 +1,21 @@
 {
     "produto":  "ifEsocial",
-    "versao":  "1.8.36.0",
-    "data":  "2026-12-22",
-    "titulo":  "ifEsocial 1.8.36.0",
-    "download":  "https://github.com/ifsales/IfEsocial/releases/download/v1.8.36.0/ifEsocial_Setup_1.8.36.0.exe",
-    "arquivo":  "ifEsocial_Setup_1.8.36.0.exe",
-    "sha256":  "c15570bc0527a9b6b81baa58319031ab98cc79332502dade2d19e652b9b47b5f",
+    "versao":  "1.8.39.0",
+    "data":  "2026-12-23",
+    "titulo":  "ifEsocial 1.8.39.0",
+    "download":  "https://github.com/ifsales/IfEsocial/releases/download/v1.8.39.0/ifEsocial_Setup_1.8.39.0.exe",
+    "arquivo":  "ifEsocial_Setup_1.8.39.0.exe",
+    "sha256":  "2864a962007dab9a5733773f475cff99dfcebf9155ab88a4f55b45c2160f4953",
     "portable":  {
-                     "arquivo":  "ifEsocial_Portable_1.8.36.0.zip",
-                     "download":  "https://github.com/ifsales/IfEsocial/releases/download/v1.8.36.0/ifEsocial_Portable_1.8.36.0.zip",
-                     "sha256":  "4d01bc5663ee368e36ddc3a0fecfd7db382bc18f123db01ed126323c0d6e8cb3"
+                     "arquivo":  "ifEsocial_Portable_1.8.39.0.zip",
+                     "download":  "https://github.com/ifsales/IfEsocial/releases/download/v1.8.39.0/ifEsocial_Portable_1.8.39.0.zip",
+                     "sha256":  "8ada4616ecec6f37d0134a8d78f646eefa678427447d4b1db48edcdb2e31c6f0"
                  },
     "obrigatoria":  false,
     "descricao":  [
-                      "S-1210: pagamento da rescisão (erros 861 e 726)",
-                      "S-1210: folha paga no mês seguinte",
-                      "Envio automático: S-1210 já excluído"
+                      "Consulta de lote",
+                      "Recibos para o SIP: fechamento, reabertura e cadastro de benefício",
+                      "Script de recibos salvo em arquivo",
+                      "Também nesta atualização (versões 1.8.37 e 1.8.38, não publicadas antes)"
                   ]
 }
