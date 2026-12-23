@@ -1,21 +1,18 @@
 {
     "produto":  "ifEsocial",
-    "versao":  "1.8.39.0",
+    "versao":  "1.8.40.0",
     "data":  "2026-12-23",
-    "titulo":  "ifEsocial 1.8.39.0",
-    "download":  "https://github.com/ifsales/IfEsocial/releases/download/v1.8.39.0/ifEsocial_Setup_1.8.39.0.exe",
-    "arquivo":  "ifEsocial_Setup_1.8.39.0.exe",
-    "sha256":  "2864a962007dab9a5733773f475cff99dfcebf9155ab88a4f55b45c2160f4953",
+    "titulo":  "ifEsocial 1.8.40.0",
+    "download":  "https://github.com/ifsales/IfEsocial/releases/download/v1.8.40.0/ifEsocial_Setup_1.8.40.0.exe",
+    "arquivo":  "ifEsocial_Setup_1.8.40.0.exe",
+    "sha256":  "e013eab4daec598c9021ab413b61d09a1306e4c3cd31a76ba5416c3ec2a31445",
     "portable":  {
-                     "arquivo":  "ifEsocial_Portable_1.8.39.0.zip",
-                     "download":  "https://github.com/ifsales/IfEsocial/releases/download/v1.8.39.0/ifEsocial_Portable_1.8.39.0.zip",
-                     "sha256":  "8ada4616ecec6f37d0134a8d78f646eefa678427447d4b1db48edcdb2e31c6f0"
+                     "arquivo":  "ifEsocial_Portable_1.8.40.0.zip",
+                     "download":  "https://github.com/ifsales/IfEsocial/releases/download/v1.8.40.0/ifEsocial_Portable_1.8.40.0.zip",
+                     "sha256":  "93a7ec92b4dfa069ba6e9e66d602261130e9b6ceb9cafac4bd1f53dbf3377af6"
                  },
     "obrigatoria":  false,
     "descricao":  [
-                      "Consulta de lote",
-                      "Recibos para o SIP: fechamento, reabertura e cadastro de benefício",
-                      "Script de recibos salvo em arquivo",
-                      "Também nesta atualização (versões 1.8.37 e 1.8.38, não publicadas antes)"
+                      "Relatório dos fechamentos direto em PDF"
                   ]
 }
