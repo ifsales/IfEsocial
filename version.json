@@ -1,18 +1,19 @@
 {
     "produto":  "ifEsocial",
-    "versao":  "1.8.40.0",
+    "versao":  "1.8.41.0",
     "data":  "2026-12-23",
-    "titulo":  "ifEsocial 1.8.40.0",
-    "download":  "https://github.com/ifsales/IfEsocial/releases/download/v1.8.40.0/ifEsocial_Setup_1.8.40.0.exe",
-    "arquivo":  "ifEsocial_Setup_1.8.40.0.exe",
-    "sha256":  "e013eab4daec598c9021ab413b61d09a1306e4c3cd31a76ba5416c3ec2a31445",
+    "titulo":  "ifEsocial 1.8.41.0",
+    "download":  "https://github.com/ifsales/IfEsocial/releases/download/v1.8.41.0/ifEsocial_Setup_1.8.41.0.exe",
+    "arquivo":  "ifEsocial_Setup_1.8.41.0.exe",
+    "sha256":  "5c1c9935d3959c5d6d8b83af0512e18c2ed9adbf986024ba0acfcc46326ec8c0",
     "portable":  {
-                     "arquivo":  "ifEsocial_Portable_1.8.40.0.zip",
-                     "download":  "https://github.com/ifsales/IfEsocial/releases/download/v1.8.40.0/ifEsocial_Portable_1.8.40.0.zip",
-                     "sha256":  "93a7ec92b4dfa069ba6e9e66d602261130e9b6ceb9cafac4bd1f53dbf3377af6"
+                     "arquivo":  "ifEsocial_Portable_1.8.41.0.zip",
+                     "download":  "https://github.com/ifsales/IfEsocial/releases/download/v1.8.41.0/ifEsocial_Portable_1.8.41.0.zip",
+                     "sha256":  "5b6640bd8d7a6c9cbddb20262b229a6523a4c009ab43f6bc787f18766afb1f48"
                  },
     "obrigatoria":  false,
     "descricao":  [
-                      "Relatório dos fechamentos direto em PDF"
+                      "Janela principal",
+                      "Relatório dos fechamentos no formato final"
                   ]
 }
